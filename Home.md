@@ -4,4 +4,4 @@ Table of contents:
 - #### [Setting the project up](https://github.com/RaduBratan/Emulair/wiki/1.-Setting-the-project-up)
 - #### [Code explanation](https://github.com/RaduBratan/Emulair/wiki/2.-Code-explanation)
 - #### [Frequently asked questions](https://github.com/RaduBratan/Emulair/wiki/3.-Frequently-asked-questions)
-- #### [Respectarea cerințelor](https://github.com/RaduBratan/Emulair/wiki/4.-Respectarea-cerințelor)
+- #### [Project requirements](https://github.com/RaduBratan/Emulair/wiki/4.-Project-requirements)
