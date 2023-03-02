@@ -2,4 +2,4 @@ Welcome to the Emulair wiki! Here you will find tutorials on how to build and ru
 
 Table of contents:
 - #### [Setting the project up](https://github.com/RaduBratan/Emulair/wiki/Setting-the-project-up)
-- #### Frequently asked questions
+- #### [Frequently asked questions](https://github.com/RaduBratan/Emulair/wiki/Frequently-asked-questions)
