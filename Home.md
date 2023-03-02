@@ -5,3 +5,4 @@ Table of contents:
 - #### [Code explanation](https://github.com/RaduBratan/Emulair/wiki/2.-Code-explanation)
 - #### [Frequently asked questions](https://github.com/RaduBratan/Emulair/wiki/3.-Frequently-asked-questions)
 - #### [Project requirements](https://github.com/RaduBratan/Emulair/wiki/4.-Project-requirements)
+- #### [More about the project](https://github.com/RaduBratan/Emulair/wiki/5.-More-about-the-project)
