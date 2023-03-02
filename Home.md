@@ -2,4 +2,4 @@ Welcome to the Emulair wiki! Here you will find tutorials on how to build and ru
 
 Table of contents:
 - #### Setting the project up in Android Studio
-- Frequently asked questions
+- #### Frequently asked questions
