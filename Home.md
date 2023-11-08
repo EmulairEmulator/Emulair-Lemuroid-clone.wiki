@@ -4,5 +4,6 @@ Table of contents:
 - #### [Setting the project up](https://github.com/RaduBratan/Emulair/wiki/1.-Setting-the-project-up)
 - #### [Code documentation](https://github.com/RaduBratan/Emulair/wiki/2.-Code-documentation)
 - #### [SDM project requirements](https://github.com/RaduBratan/Emulair/wiki/3.-SDM-project-requirements)
-- #### [Frequently asked questions](https://github.com/RaduBratan/Emulair/wiki/4.-Frequently-asked-questions)
-- #### [More about Emulair](https://github.com/RaduBratan/Emulair/wiki/5.-More-about-Emulair)
+- #### [SWE project requirements](https://github.com/RaduBratan/Emulair/wiki/4.-SDM-project-requirements)
+- #### [Frequently asked questions](https://github.com/RaduBratan/Emulair/wiki/5.-Frequently-asked-questions)
+- #### [More about Emulair](https://github.com/RaduBratan/Emulair/wiki/6.-More-about-Emulair)
