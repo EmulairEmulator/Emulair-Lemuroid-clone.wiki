@@ -7,5 +7,3 @@ Table of contents:
 - #### [SWE project requirements](https://github.com/Emulair/Emulair-Android/wiki/4.-SWE-project-requirements)
 - #### [Frequently asked questions](https://github.com/Emulair/Emulair-Android/wiki/5.-Frequently-asked-questions)
 - #### [More about Emulair](https://github.com/Emulair/Emulair-Android/wiki/6.-More-about-Emulair)
-- ## State Diagram
-[adding_favourite_game_from_game_list_flow.pdf](https://github.com/inginerie-software-2023-2024/proiect-inginerie-software-emulair/files/13468557/adding_favourite_game_from_game_list_flow.pdf)
